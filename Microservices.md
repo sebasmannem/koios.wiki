@@ -1,5 +1,5 @@
 #General
-[martinfowler.com/articles/microservices.html] shows some information about the background of microservices.
+[martinfowler.com](martinfowler.com/articles/microservices.html) shows some information about the background of microservices.
 The way it is implemented in Koios, is:
 * Every functionality is implemented in a different program, resulting in a different process
 * Every functionality is connected by another microservice and/or connects to another microservice, with 2 important exceptions:
