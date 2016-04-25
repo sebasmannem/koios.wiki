@@ -1,7 +1,10 @@
 #intro
 * You might see this as a Database Load balancer, one network connection to address multiple databases on multiple platforms. Like Oracle Connection Manager, or pgpool, but for multiple platforms.
 * You migth see this as a Logical Database manager, same as LVM, but for databases instead of block devices.
+
 But actually Koios is more. 
+
+
 #virtualisation platform
 Koios is a database virtualisation platform. You can connect multiple types of Structured Storage (relation databases, NoSQL and probably even more) to Koios and address them from multiple types of clients. You can store your data in multiple atabases at once, spread the data over multiple databases, etc. In addition tot this, Koios can migrate data between them, giving you superb flexibility. The names, types, versions, etc of your database servers and databases are of no importance to your application anymore.
 #Microservices
