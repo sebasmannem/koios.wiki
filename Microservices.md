@@ -10,8 +10,9 @@ The way it is implemented in Koios, is:
     * Stopping unused services,
     * Reloading config of running microservices when neeed
     * Actionas like migrating (balancing load) and patching is done by stopping the victim and restarting them from new binaries, or on other servers
+
 #list of micorservices
-##connectors
+    #connectors
 These are the microservices that grant connectivity to the applications using Koios to gain acces to data.
 Some examples are:
 * [psql-wire]: a listener for psql clients (start with this, since it is open)
@@ -20,28 +21,28 @@ but more may be created later, like:
 * [mssql-wire]: a listener for SQL Server client connections
 * [mysql-wire]: a listener for mySQL client connections
 * [nosql-wire]: a listener for noSQL connections (most of them anyway), using REST
-##platform services
+    #platform services
 This is where the core of the koios platform lies.
 All the logic and power comes from these services:
 * [platform-scan]-service: collect data from (main) adapter(s). The complexity is in:
-** merge striped data
-** only proces one for synced data
-** skip data in backlogs
-** etc...
+    * merge striped data
+    * only proces one for synced data
+    * skip data in backlogs
+    * etc...
 * [platform-join]-service: perform inner, outer, left and right join operations
 * [platform-group]-service: perform grouping operations (might be a suboperation of scan and join aswel)
 * [platform-order]-service: perform sorting operations
 * [platform-transaction]-service: manage distributed transactions
 * [platform-constraint]-service: check constraints
-##datamanagement services
+    #datamanagement services
 * [datamgmt-sync]-service: sync data between multiple datasources
 * [datamgmt-migrate]-service: migrate data from one data source to another
-##supporting services
+    #supporting services
 * [supporting-config]-service: hold config for your cluster
 * [supporting-qep]-service: generating Query Execution plan (connect the platform services together)
 * [supporting-auth]-service: for federated authentication
 * [supporting-register]-service: all microservices register themselves. This is input for management agents
-##adapters
+    #adapters
 Some examples are:
 * [psql-adapter]: an adapter that connects to psql clusters
 but more may be created later, like:
