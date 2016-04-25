@@ -21,7 +21,8 @@ but more may be created later, like:
 * [mssql-wire]: a listener for SQL Server client connections
 * [mysql-wire]: a listener for mySQL client connections
 * [nosql-wire]: a listener for noSQL connections (most of them anyway), using REST
-    #platform services
+
+##platform services
 This is where the core of the koios platform lies.
 All the logic and power comes from these services:
 * [platform-scan]-service: collect data from (main) adapter(s). The complexity is in:
@@ -34,14 +35,17 @@ All the logic and power comes from these services:
 * [platform-order]-service: perform sorting operations
 * [platform-transaction]-service: manage distributed transactions
 * [platform-constraint]-service: check constraints
+
 ##datamanagement services
 * [datamgmt-sync]-service: sync data between multiple datasources
 * [datamgmt-migrate]-service: migrate data from one data source to another
+
 ##supporting services
 * [supporting-config]-service: hold config for your cluster
 * [supporting-qep]-service: generating Query Execution plan (connect the platform services together)
 * [supporting-auth]-service: for federated authentication
 * [supporting-register]-service: all microservices register themselves. This is input for management agents
+
 ##adapters
 Some examples are:
 * [psql-adapter]: an adapter that connects to psql clusters
