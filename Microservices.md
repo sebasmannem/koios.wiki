@@ -12,7 +12,7 @@ The way it is implemented in Koios, is:
     * Actionas like migrating (balancing load) and patching is done by stopping the victim and restarting them from new binaries, or on other servers
 
 #list of micorservices
-    #connectors
+##connectors
 These are the microservices that grant connectivity to the applications using Koios to gain acces to data.
 Some examples are:
 * [psql-wire]: a listener for psql clients (start with this, since it is open)
@@ -34,15 +34,15 @@ All the logic and power comes from these services:
 * [platform-order]-service: perform sorting operations
 * [platform-transaction]-service: manage distributed transactions
 * [platform-constraint]-service: check constraints
-    #datamanagement services
+##datamanagement services
 * [datamgmt-sync]-service: sync data between multiple datasources
 * [datamgmt-migrate]-service: migrate data from one data source to another
-    #supporting services
+##supporting services
 * [supporting-config]-service: hold config for your cluster
 * [supporting-qep]-service: generating Query Execution plan (connect the platform services together)
 * [supporting-auth]-service: for federated authentication
 * [supporting-register]-service: all microservices register themselves. This is input for management agents
-    #adapters
+##adapters
 Some examples are:
 * [psql-adapter]: an adapter that connects to psql clusters
 but more may be created later, like:
