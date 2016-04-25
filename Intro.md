@@ -4,7 +4,6 @@
 
 But actually Koios is more. 
 
-
 #virtualisation platform
 Koios is a database virtualisation platform. You can connect multiple types of Structured Storage (relation databases, NoSQL and probably even more) to Koios and address them from multiple types of clients. You can store your data in multiple atabases at once, spread the data over multiple databases, etc. In addition tot this, Koios can migrate data between them, giving you superb flexibility. The names, types, versions, etc of your database servers and databases are of no importance to your application anymore.
 
@@ -16,13 +15,9 @@ The management interface helps you to maintain many servers with many microservi
 
 #What is it good for
 In the end, this platform will help in:
-
-*managing multiple database platforms,
-
-*migrating between them,
-
-*benefitting from best-of-bread between RDBMS-es,
-
-*etc.
+* managing multiple database platforms,
+* migrating between them,
+* benefitting from best-of-bread between RDBMS-es,
+* etc.
 
 Of coarse 'cloud enabled applications' have these features (and more) built in their architecture, but legacy applications will certainly benefit from using Koios as the connection layer.
