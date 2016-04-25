@@ -3,8 +3,8 @@
 The way it is implemented in Koios, is:
 * Every functionality is implemented in a different program, resulting in a different process
 * Every functionality is connected by another microservice and/or connects to another microservice, with 2 important exceptions:
-*    * Connectors, which are connected by applications connecting to Koios
-*    * Adapters, which connect to data holders, such as structured databases
+    *    * Connectors, which are connected by applications connecting to Koios
+    *    * Adapters, which connect to data holders, such as structured databases
 * Every Koios server is equiped with an agent, wich manages the services on the server
 ** Starting new ones when necessary
 ** Stopping unused services,
