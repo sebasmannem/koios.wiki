@@ -18,7 +18,11 @@ The management interface helps you to maintain many servers with many microservi
 In the end, this platform will help in:
 
 *managing multiple database platforms,
+
 *migrating between them,
+
 *benefitting from best-of-bread between RDBMS-es,
+
 *etc.
+
 Of coarse 'cloud enabled applications' have these features (and more) built in their architecture, but legacy applications will certainly benefit from using Koios as the connection layer.
