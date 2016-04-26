@@ -45,6 +45,7 @@ All the logic and power comes from these services:
 * [[supporting-qep]]-service: generating Query Execution plan (connect the platform services together)
 * [[supporting-auth]]-service: for federated authentication
 * [[supporting-register]]-service: all microservices register themselves. This is input for management agents
+* [[supporting-logging]]-service: all logging from all microservices are handled by logging services.
 
 ##Adapters
 Some examples are:
