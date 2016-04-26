@@ -12,7 +12,7 @@ The way it is implemented in Koios, is:
     * Actionas like migrating (balancing load) and patching is done by stopping the victim and restarting them from new binaries, or on other servers
 
 #List of microservices
-##Connectors
+##[[Connectors]]
 These are the microservices that grant connectivity to the applications using Koios to gain acces to data.
 Some examples are:
 * [[psql-connector]]: a listener for psql clients (start with this, since it is open)
