@@ -11,7 +11,7 @@ The way it is implemented in Koios, is:
     * Reloading config of running microservices when neeed
     * Actionas like migrating (balancing load) and patching is done by stopping the victim and restarting them from new binaries, or on other servers
 
-#List of micorservices
+#List of microservices
 ##Connectors
 These are the microservices that grant connectivity to the applications using Koios to gain acces to data.
 Some examples are:
