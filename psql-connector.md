@@ -1,0 +1,4 @@
+#why
+The postgres wire protocol is open and well documented. This is one of the important considerations to startout with the psql-wire acceptor. There is the psql-wire.py and there is the postgresql source code, which handles psql-wire connections and is written in C.
+#what
+The psql connector is used for applications that connect to Koios but where written to connect to a postgresql database natively. For now this is the primary connector (any new application would be recommended to use this connector), up until the point when a reason might arise to switch to a Koios specific adapter that might support some other features, that cannot be handled by the postgres connector.
