@@ -15,12 +15,12 @@ The way it is implemented in Koios, is:
 ##Connectors
 These are the microservices that grant connectivity to the applications using Koios to gain acces to data.
 Some examples are:
-* [[psql-wire]]: a listener for psql clients (start with this, since it is open)
+* [[psql-connector]]: a listener for psql clients (start with this, since it is open)
 but more may be created later, like:
-* [[ora-wire]]: a listener for Oracle client connections
-* [[mssql-wire]]: a listener for SQL Server client connections
-* [[mysql-wire]]: a listener for mySQL client connections
-* [[nosql-wire]]: a listener for noSQL connections (most of them anyway), using REST
+* [[ora-connector]]: a listener for Oracle client connections
+* [[mssql-connector]]: a listener for SQL Server client connections
+* [[mysql-connector]]: a listener for mySQL client connections
+* [[nosql-connector]]: a listener for noSQL connections (most of them anyway), using REST
 
 ##Platform services
 This is where the core of the koios platform lies.
