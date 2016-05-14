@@ -2,8 +2,8 @@ There is much thought about protocol's that can and should be used.
 The following should be possible:
 1. One implementation for alle communication between all microservices
 1. Management and control
-* Read and change configuration of the Koios cluster
-* Read status of components
+1. * Read and change configuration of the Koios cluster
+1. * Read status of components
 * Trigger data sync and rebalancing
 1. Data communication per record
 1. Data communication for total recordset (bulk)
