@@ -1,5 +1,19 @@
 There is much thought about protocol's that can and should be used.
-There are three main thoughts:
+The following should be possible:
+# One implementation for alle communication between all microservices
+# Management and control
+#* Read and change configuration of the Koios cluster
+#* Read status of components
+#* Trigger data sync and rebalancing
+# Data communication per record
+# Data communication for total recordset (bulk)
+# Security
+#* Handshake channel security
+#* Communication isolation
+#* Authentication and authorization with low footprint
+# Stateless layer 3, but statefull sessions with longer duration
+
+There are three main thoughts about implementation:
 * REST/json
 * The SQLwire protocol of postgres
 * a custom protocol
