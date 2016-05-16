@@ -8,5 +8,5 @@ For now Koios will start out with python as it's primary language and C for perf
 This means that all the primary microservices (the ones that impact performance greatly anyway) will be coded in Python.
 If issues arise that migh require a coding in a deeper layer to properly fix (such as performance issues, or technology that is not yet availablein Python) sub libraries might be created using C.
 
-==multithreading or forking==
+==Multithreading or forking==
 Both actually. Primarilly forking will be used for every new connection. However, for one connection, multiple callouts to other microservices might be needed, and multithreading might be applied to enhance performance. Consider for instance the join service. It will callout to multiple scan services. Every callout will be another thread in the same process and might load a number of records so that data is read in parallel and waits will diminish.
